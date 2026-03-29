@@ -22,10 +22,7 @@ A minimalist **habit & productivity tracker** built with React Native (Expo) and
 - Habits, todos, and daily todos with timeframes appear as colour-coded blocks
 - Tap any block to toggle completion with **optimistic UI updates** (instant feedback, synced to DB in background)
 
-### 📊 Analytics
-- Monthly completion calendar (green / red / blue / yellow heat cells)
-- Weekly report per habit with 7-day completion boxes
-- Weekly and monthly reflection text prompts
+
 
 ### 🔐 Auth & Data
 - Supabase Auth (email/password)
@@ -123,13 +120,14 @@ All tables use Row Level Security — each user can only read/write their own ro
 
 ---
 
-## Roadmap
+## Roadmap (Upcoming Features)
 
-- [ ] Push notifications / reminders at scheduled habit times
-- [ ] Scheduling UI (drag tasks onto the routine timeline)
-- [ ] XP levelling system & profile screen
-- [ ] Widget support (routine snapshot already written to AsyncStorage)
-- [ ] Full Analytics screen powered by live Supabase data
+- [ ] **Push Notifications:** Local reminders based on habit timeframes using `expo-notifications`.
+- [ ] **Drag-and-Drop Scheduling UI:** Interactive 24-hour timeline using `react-native-gesture-handler` and `reanimated` to assign times to unscheduled tasks.
+- [ ] **Live Analytics Dashboard:** Supabase-powered completion heatmaps, streak tracking, and weekly/monthly reflections.
+- [ ] **Gamification (XP & Levelling):** A user profile system that calculates global user level based on XP earned from completions.
+- [ ] **Offline Persistence:** Caching routines and habits via `AsyncStorage` to allow offline viewing and background syncing.
+- [ ] **Home Screen Widgets:** iOS/Android widgets displaying the daily routine snapshot.
 
 ---
 
